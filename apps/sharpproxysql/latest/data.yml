@@ -1,0 +1,83 @@
+additionalProperties:
+  formFields:
+    - default: 5080
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: "HTTP Port (Web Console)"
+      labelZh: "HTTP 端口（Web 控制台）"
+      label:
+        en: HTTP Port (Web Console)
+        ja: HTTPポート（Webコンソール）
+        ms: Port HTTP (Konsol Web)
+        pt-br: Porta HTTP (Console Web)
+        ru: HTTP-порт (веб-консоль)
+        ko: HTTP 포트 (웹 콘솔)
+        zh-Hant: HTTP 連接埠（網頁主控台）
+        zh: HTTP 端口（Web 控制台）
+      required: true
+      rule: paramPort
+      type: number
+
+    - default: 33060
+      envKey: PANEL_APP_PORT_PROXY
+      labelEn: "MySQL Proxy Port"
+      labelZh: "MySQL 代理端口"
+      label:
+        en: MySQL Proxy Port
+        ja: MySQLプロキシポート
+        ms: Port Proksi MySQL
+        pt-br: Porta de proxy MySQL
+        ru: Порт прокси MySQL
+        ko: MySQL 프록시 포트
+        zh-Hant: MySQL 代理連接埠
+        zh: MySQL 代理端口
+      required: true
+      rule: paramPort
+      type: number
+
+    - default: "admin"
+      envKey: SPS_ADMIN_USERNAME
+      labelEn: "Console Admin Username"
+      labelZh: "控制台管理员用户名"
+      label:
+        en: Console Admin Username
+        ja: コンソール管理者ユーザー名
+        ms: Nama Pengguna Pentadbir Konsol
+        pt-br: Nome de usuário do administrador do console
+        ru: Имя администратора консоли
+        ko: 콘솔 관리자 사용자 이름
+        zh-Hant: 主控台管理員使用者名稱
+        zh: 控制台管理员用户名
+      required: true
+      type: text
+
+    - default: "admin123"
+      envKey: SPS_ADMIN_PASSWORD
+      labelEn: "Console Admin Password"
+      labelZh: "控制台管理员密码"
+      label:
+        en: Console Admin Password
+        ja: コンソール管理者パスワード
+        ms: Kata Laluan Pentadbir Konsol
+        pt-br: Senha do administrador do console
+        ru: Пароль администратора консоли
+        ko: 콘솔 관리자 비밀번호
+        zh-Hant: 主控台管理員密碼
+        zh: 控制台管理员密码
+      required: true
+      type: password
+
+    - default: ""
+      envKey: SPS_Jwt__SigningKey
+      labelEn: "JWT Signing Key (min 32 bytes, leave empty to auto-generate)"
+      labelZh: "JWT 签名密钥（至少 32 字节，留空自动生成并持久化）"
+      label:
+        en: JWT Signing Key (min 32 bytes, leave empty to auto-generate)
+        ja: JWT署名キー（32バイト以上、空欄で自動生成）
+        ms: Kunci Tandatangan JWT (minimum 32 bait, biarkan kosong untuk dijana automatik)
+        pt-br: Chave de assinatura JWT (mínimo 32 bytes, deixe vazio para gerar automaticamente)
+        ru: Ключ подписи JWT (минимум 32 байта, оставьте пустым для автосоздания)
+        ko: JWT 서명 키 (최소 32바이트, 비워 두면 자동 생성)
+        zh-Hant: JWT 簽名金鑰（至少 32 位元組，留空自動產生並持久化）
+        zh: JWT 签名密钥（至少 32 字节，留空自动生成并持久化）
+      required: false
+      type: password

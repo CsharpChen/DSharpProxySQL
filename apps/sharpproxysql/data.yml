@@ -1,0 +1,38 @@
+name: sharpproxysql
+tags:
+    - 数据库
+    - 代理
+title: SharpProxySQL 高可用 MySQL 代理 | SharpProxySQL
+description: 内置 Web 控制台的 MySQL 高可用代理中间件，支持读写分离、主从复制向导、自动故障转移、旧主回归与自动切回。
+additionalProperties:
+    key: sharpproxysql
+    name: sharpproxysql
+    tags:
+      - Database
+      - Proxy
+    shortDescZh: 内置 Web 控制台的 MySQL 高可用代理
+    shortDescEn: High-availability MySQL proxy with built-in web console
+    description:
+        en: |
+          SharpProxySQL is a MySQL high-availability proxy with a built-in web console. It provides read/write splitting, a replication setup wizard, real-time replication monitoring, automatic failover, old-primary rejoin and automatic failback, SQL auditing, per-project proxy accounts, and encrypted credential storage — all in a single self-hosted service.
+        ja: |
+          SharpProxySQL は、Web コンソールを内蔵した MySQL 高可用プロキシです。読み書き分離、レプリケーション設定ウィザード、リアルタイム監視、自動フェイルオーバー、旧プライマリの再参加と自動フェイルバック、SQL 監査、プロジェクト単位のプロキシアカウント、暗号化された認証情報の保存を、単一のセルフホスト型サービスで提供します。
+        ms: |
+          SharpProxySQL ialah proksi MySQL ketersediaan tinggi dengan konsol web terbina dalam. Ia menyediakan pemisahan baca/tulis, wizard persediaan replikasi, pemantauan replikasi masa nyata, failover automatik, penggabungan semula primer lama dan failback automatik, audit SQL, akaun proksi setiap projek, serta penyimpanan kelayakan yang disulitkan — semuanya dalam satu perkhidmatan yang dihoskan sendiri.
+        pt-br: |
+          SharpProxySQL é um proxy MySQL de alta disponibilidade com console web integrado. Oferece separação de leitura/gravação, assistente de configuração de replicação, monitoramento de replicação em tempo real, failover automático, reintegração do primário antigo com failback automático, auditoria de SQL, contas de proxy por projeto e armazenamento criptografado de credenciais — tudo em um único serviço auto-hospedado.
+        ru: |
+          SharpProxySQL — прокси для MySQL высокой доступности со встроенной веб-консолью. Поддерживает разделение чтения и записи, мастер настройки репликации, мониторинг репликации в реальном времени, автоматический отказоустойчивый переход, возврат старого первичного узла и автоматический возврат нагрузки, аудит SQL, прокси-аккаунты для каждого проекта и шифрованное хранение учётных данных — всё в одном self-hosted сервисе.
+        ko: |
+          SharpProxySQL은 웹 콘솔이 내장된 MySQL 고가용성 프록시입니다. 읽기/쓰기 분리, 복제 설정 마법사, 실시간 복제 모니터링, 자동 장애 조치, 이전 프라이머리 재합류와 자동 장애 복구, SQL 감사, 프로젝트별 프록시 계정, 암호화된 자격 증명 저장을 하나의 셀프 호스팅 서비스로 제공합니다.
+        zh-hant: |
+          SharpProxySQL 是內建 Web 主控台的 MySQL 高可用代理。提供讀寫分離、主從複製精靈、即時複製監控、自動故障轉移、舊主回歸與自動切回、SQL 審計、專案級代理帳號，以及加密憑證儲存，全部整合於單一自架服務中。
+        zh: |
+          SharpProxySQL 是内置 Web 控制台的 MySQL 高可用代理中间件。提供读写分离、主从复制向导、实时复制监控、自动故障转移、旧主回归与自动切回、SQL 审计、项目级代理账号，以及加密凭证存储，全部整合于单一自托管服务中。
+    type: runtime
+    crossVersionUpdate: false
+    limit: 0
+    recommend: 0
+    batchInstallSupport: true
+    architectures:
+      - amd64
