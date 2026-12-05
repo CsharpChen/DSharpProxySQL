@@ -39,6 +39,8 @@ Prerequisites: 1Panel is installed and the server can pull images from the `dock
 **Option 1: One-shot script (recommended, run on the server)**
 
 ```bash
+git clone https://github.com/CsharpChen/DSharpProxySQL.git
+cd DSharpProxySQL
 sudo bash init.sh
 ```
 

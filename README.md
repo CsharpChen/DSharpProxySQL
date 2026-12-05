@@ -39,6 +39,8 @@
 **方式一:一键脚本(推荐,在服务器上执行)**
 
 ```bash
+git clone https://github.com/CsharpChen/DSharpProxySQL.git
+cd DSharpProxySQL
 sudo bash init.sh
 ```
 
